@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind</title>
+    <!-- Tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+    
+
+
+</head>
+<body>
+    <header class="flex justify-between items-center bg-green-500 text-green-50 p-4 sticky top-0 z-1">
+        <img src="https://img.pikbest.com/png-images/20241110/circular-icon-with-a-yoga-meditation-symbol_11076892.png!sw800" alt="" width="50px" height="50px" >
+        <h1 class="text-4xl">YogaMate</h1>
+        <ul class="flex">
+            <li class="mx-6 border rounded-full px-3 py-2 hover:bg-green-50 hover:text-green-950 text-shadow-lg/20"><a href="">Home</a></li>
+            <li class="mx-6 border rounded-full px-3 py-2 hover:bg-green-50 hover:text-green-950 text-shadow-lg/20"><a href="">About</a></li>
+            <li class="mx-6 border rounded-full px-3 py-2 hover:bg-green-50 hover:text-green-950 text-shadow-lg/20"><a href="">Booking</a></li>
+            <li class="mx-6 border rounded-full px-3 py-2 hover:bg-green-50 hover:text-green-950 text-shadow-lg/20"><a href="">Classes</a></li>
+            <li class="mx-6 border rounded-full px-3 py-2 hover:bg-green-50 hover:text-green-950 text-shadow-lg/20"><a href="">Contact</a></li>
+        </ul>
+    </header>
+    <!-- BANNER IMAGE -->
+     <section class="w-full h-screen bg-cover bg-fixed bg-center bg-[url(https://png.pngtree.com/background/20250209/original/pngtree-photo-of-a-woman-doing-yoga-outdoors-in-a-fresh-green-picture-image_15690981.jpg)] relative">
+     <div class="absolute top-30 left-100 border border-2 p-20 bg-grren-650/50">
+
+        <h1 class="text-4xl text-green-50 text-center">Find Your Inner Peace</h1>
+        <p class="text-3xl text-green-50 text-center">Book a Meditation or Yoga session today</p>
+        <div class="text-center">
+
+        </div>
+     </div>
+     </section>
+     <!-- About US -->
+      <section class="h-screen p-20" >
+        <h1 class="text-4xl text-center">About Us</h1>
+        <div class="flex justify-items-center my-6">
+          <div class="w-1/2 justify-items-center">
+            <h1 class="text-3xl">YogaMate</h1>
+            <p class="text-justify p-5">At YogaMate, we believe yoga is more than just movement—it’s a way of life. Our mission is to guide you on a journey of balance, mindfulness, and holistic well-being. Whether you’re a beginner discovering your first asanas or an experienced practitioner deepening your practice, YogaMate is your trusted companion.
+            <h3 class="text-3xl">🌿 What We Offer</h3>
+       <ul class="text-justify p-5">
+          <li><strong>Guidance</strong>  – Easy-to-follow classes, tutorials, and resources for all levels.</li>
+          <li><strong>Community Connection</strong>  – A supportive space where yogis from around the world can share, learn, and grow together.</li>
+          <li>
+              <strong>Holistic Wellness</strong>  – Beyond poses, we explore meditation, breathwork, nutrition, and lifestyle practices that nurture body, mind, and spirit.
+          </li>
+          <li><strong>Authenticity</strong>  – Rooted in traditional yoga philosophy, yet adapted for modern living.</li>
+        </ul>
+         <h3 class="text-3xl">🌞 Our Vision</h3>
+        <p class="text-justify p-4"> To inspire people everywhere to embrace yoga not just as exercise, but as a path to inner peace, strength, and joy.
+         </p>
+          </div>
+          <div class="w-1/2 ...">
+            <img src="https://cdn.pixabay.com/photo/2016/05/10/21/50/meditation-1384758_1280.jpg" alt="" class="h-123">
+          </div>
+        </div>
+      </section>
+    <!-- demo video -->
+     <section class="h-screen p-20">
+        <div class=" border border-2 p-10 bg-grren-650/50">
+            <h1 class="text-center text-4xl mt-1 p-5">Watch Demo</h1>
+            <div class="flex justify-evenly">
+                <div class="">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/s6tsz0avJ3s?si=bdRL8btc8LSKEZg5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+          <div class="">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/j525rv8_wEY?si=sSdTzyjZPmczR9XN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div></div>
+          
+        </div>
+     </section>
+
+<!-- our classes class -->
+ <section class="h-screen">
+    <h1 class="text-4xl text-center my-5 text-green-950">Our Classes</h1>
+    <div class="flex justify-evenly">
+        <div class="border border-green border-2 p-10 rounded-full bg-green-50 hover:bg-green-500 hover:text-green-50 scale-95 hover:scale-120 translate-2">Beginner Yoga Perfect for those starting their journey</div>
+        <div class="border border-green border-2 p-10 rounded-full bg-green-50 hover:bg-green-500 hover:text-green-50 scale-95 hover:scale-120 translate-2">Beginner Yoga Perfect for those starting their journey</div>
+    </div>
+    <div class="flex justify-evenly my-10">
+        <div class="border border-green border-2 p-10 rounded-full bg-green-50 hover:bg-green-500 hover:text-green-50 scale-95 hover:scale-120 translate-2">Beginner Yoga Perfect for those starting their journey</div>
+        <div class="border border-green border-2 p-10 rounded-full bg-green-50 hover:bg-green-500 hover:text-green-50 scale-95 hover:scale-120 translate-2">Beginner Yoga Perfect for those starting their journey</div>
+    </div>
+    <div class="flex justify-evenly">
+        <div class="border border-green border-2 p-10 rounded-full bg-green-50 hover:bg-green-500 hover:text-green-50 scale-95 hover:scale-120 translate-2">Beginner Yoga Perfect for those starting their journey</div>
+        <div class="border border-green border-2 p-10 rounded-full bg-green-50 hover:bg-green-500 hover:text-green-50 scale-95 hover:scale-120 translate-2">Beginner Yoga Perfect for those starting their journey</div>
+    </div>
+</section>
+
+<!-- photo section -->
+ <div class="text-2xl p-5 mx-25"><h3>If you want to be happy and healthy, you need to be meditate</h3></div>
+ <section class="h-screen justify-items-center">
+    
+    
+    <div class="flex justify-items-center">
+        
+    <div class="w-1/2 ...">
+      <div class="flex justify-items-center">
+      <div class="relative row-span-3">
+        <img src="https://cdn.prod.website-files.com/683b218dcc58f93d54ce8e1d/68652f0711c525003942e77b_686518b2a4bf05b7852d0ca1_Alternate%2520Nostril.webp" alt="" class="h-150 w-80 rounded-t-lg rounded-b-lg">
+        <h3 class="absolute bottom-4 left-20 text-white"> <strong>Beginner (in person)</strong></h3>
+      </div>
+      <div class="relative col-span-2 mx-5">
+        <img src="https://www.indiannatya.com/my_contentz/uploads/2023/02/Yoga1-1.jpg" alt="" class="h-80 w-70 rounded-t-lg rounded-b-lg">
+        <h3 class="absolute bottom-72 left-17 text-white"><strong>Beginner (Online)</strong></h3>
+        <img src="https://i0.wp.com/apeejay.news/wp-content/uploads/2023/06/1306-yoga-day-23-10.jpg?w=740&ssl=1" alt="" class="h-65 w-70 mt-5 rounded-t-lg rounded-b-lg">
+        <h3 class="absolute bottom-4 left-30 text-white"><strong>Youth</strong></h3>
+      </div>
+      </div>
+      </div>
+    
+    <div class="w-1/2 ...">
+        <div class="flex justify-items-center">
+        <div class="relative row-span-3">
+           <img src="https://www.thejkc.org/clientuploads/directory/component_basic_content/24-FSA-Youth-Yoga.png" alt="" class="h-65 w-70 rounded-t-lg rounded-b-lg">
+           <h3 class="absolute bottom-87 left-20 text-white"><strong>Intuition Process</strong></h3>
+           <img src="https://cdn2.stylecraze.com/wp-content/uploads/2014/09/2548-5-Effective-Yoga-Poses-To-Increase-Your-Stamina-SS.jpg.webp" alt="" class="h-80 w-70 mt-5 rounded-t-lg rounded-b-lg">
+           <h3 class="absolute bottom-4 left-25 text-white"><strong>Advanced</strong></h3>
+        </div>
+        <div class="relative col-span-2 mx-5">
+           <img src="https://cdn.pixabay.com/photo/2024/08/06/10/08/man-8948952_1280.jpg" alt="" class="h-150 w-80 rounded-t-lg rounded-b-lg">
+           <h3 class="absolute bottom-4 left-25 text-white"><strong>Follow-ups</strong></h3>
+        </div>
+        </div>
+        </div>
+        </div>
+</section>
+<!-- photo section 2 -->
+ <div class="text-2xl p-5 mx-25"><h2><Strong>Yoga Programs</Strong></h2></div>
+ <div class="text-1xl mx-30"><h2>Yoga leads you to inner peace</h2></div>
+ <section class="h-screen justify-items-center">
+    
+    
+    <div class="flex justify-items-center">
+        
+    <div class="w-1/2 ...">
+      <div class="flex justify-items-center">
+      <div class="relative row-span-3">
+        <img src="https://srisrischoolofyoga.org/in/app/uploads-yoga/bis-images/59526/2024/06/Hybrid-200Hrs-Yoga-Teacher-Training-Online-In-Person-285x627-f55_50.jpg" alt="" class="h-150 w-80 rounded-t-lg rounded-b-lg">
+        <h3 class="absolute bottom-4 left-20 text-white"> <strong>Daily Online Sri Sri Yoga</strong></h3>
+      </div>
+      <div class="relative col-span-2 mx-5">
+        <img src="https://www.artofliving.org/in-en/singledeploy/in-en//app/uploads/bis-images/25696/2023/09/meditation-yoga-happiness-program-pranayama-group-285x267-f18_19.jpg" alt="" class="h-65 w-70 rounded-t-lg rounded-b-lg">
+        <h3 class="absolute bottom-87 left-7 text-white"><strong>Happiness Program (Beginner)</strong></h3>
+        <img src="https://www.anandabodh.com/fronts/assets/images/about1/kids-yoga.jpg" alt="" class="h-80 w-70 mt-5 rounded-t-lg rounded-b-lg">
+        <h3 class="absolute bottom-4 left-15 text-white"><strong>Children and Teens</strong></h3>
+      </div>
+      </div>
+      </div>
+    
+    <div class="w-1/2 ...">
+        <div class="flex justify-items-center">
+        <div class="relative row-span-3">
+           <img src="https://theyogabarn.com/wp-content/uploads/2024/05/Bali-Spirit-Festival-2023-Wari-Om-4326-scaled.jpg" alt="" class="h-80 w-70 rounded-t-lg rounded-b-lg">
+           <h3 class="absolute bottom-72 left-16 text-white"><strong>Yoga Teacher Training</strong></h3>
+           <img src="https://mantra.care/wp-content/uploads/2023/06/corporate-yoga-workshop.webp" alt="" class="h-65 w-70 mt-5 rounded-t-lg rounded-b-lg">
+           <h3 class="absolute bottom-4 left-16 text-white"><strong>Corporate Programs</strong></h3>
+        </div>
+        <div class="relative col-span-2 mx-5">
+           <img src="https://feminien.com/wp-content/uploads/2021/07/iStock-1074959548-1255x837.jpg" alt="" class="h-150 w-80 rounded-t-lg rounded-b-lg">
+           <h3 class="absolute bottom-4 left-25 text-white"><strong>Yoga Retreats</strong></h3>
+        </div>
+        </div>
+        </div>
+        </div>
+</section>
+
+<!-- Testimonials -->
+ <section class="h-screen">
+    <h1 class="text-2xl text-center text-orange-500">Testimonials</h1>
+    <h1 class="text-4xl text-center">Our User Stories</h1>
+    <div class="row flex justify-items-center p-20">
+        <div class="col border border-2 rounded-t-lg rounded-b-lg w-370 justify-evenly">
+            <article>
+            <div class="flex items-center mb-4">
+        <img class="mx-2 mt-1 w-15 h-15 me-3 rounded-full" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Malayalam_actor_mohanlal.JPG/960px-Malayalam_actor_mohanlal.JPG" alt="">
+        <div class="font-medium text-heading">
+            <p>Mohanlal <time datetime="2014-08-16 19:00" class="block text-sm text-body">Joined on August 2014</time></p>
+        </div>
+    </div>
+    <div class="flex items-center mb-1 space-x-1 rtl:space-x-reverse">
+        <svg class="w-5 h-5 text-fg-yellow" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z"/></svg>
+        <svg class="w-5 h-5 text-fg-yellow" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z"/></svg>
+        <svg class="w-5 h-5 text-fg-yellow" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z"/></svg>
+        <svg class="w-5 h-5 text-fg-yellow" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z"/></svg>
+        <svg class="w-5 h-5 text-fg-disabled" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z"/></svg>
+    </div>
+    <p class="mb-2 text-body text-justify ms-2 me-2">The YogaMate Institute teacher training was one of the best things that happened to me. I have learnt and attended yoga classes under various teachers and practiced yoga in various styles for over 10 years… I am so glad to have found the YogaMate Institute and a teacher like Ganga who is an exceptional teacher with vast knowledge of both theory and practical aspects of yoga in its original and best form. She has changed my life in terms of my own understanding of spirituality.</p>
+    <a href="#" class="block mb-5 text-sm font-medium text-fg-brand hover:underline mx-2">Read more</a>
+    <aside>
+        <p class="mt-1 text-xs text-body mx-2">102545 people found this helpful</p>
+        <div class="flex items-center mt-3">
+            <button type="button" class="mb-2 mx-2 text-body bg-neutral-primary-soft border border-default hover:bg-neutral-secondary-medium hover:text-heading focus:ring-4 focus:ring-neutral-tertiary-soft shadow-xs font-medium leading-5 rounded-base text-xs px-3 py-1.5 focus:outline-none">Helpful</button>
+            <a href="#" class="ps-4 text-sm font-medium text-fg-brand hover:underline border-default ms-4 border-s md:mb-0">Report abuse</a>
+        </div>
+    </aside>
+</article>
+        </div>
+        <div class="col border border-2 rounded-t-lg rounded-b-lg w-370 justify-evenly mx-2">
+            <article>
+            <div class="flex items-center mb-4">
+        <img class="mx-2 mt-1 w-15 h-15 me-3 rounded-full" src="https://i0.wp.com/bollywoodprime.net/wp-content/uploads/2020/09/Mammootty-2020-1.jpg?resize=644%2C363&ssl=1" alt="">
+        <div class="font-medium text-heading">
+            <p>Mammootty <time datetime="2014-08-16 19:00" class="block text-sm text-body">Joined on September 2014</time></p>
+        </div>
+    </div>
+    <div class="flex items-center mb-1 space-x-1 rtl:space-x-reverse">
+        <svg class="w-5 h-5 text-fg-yellow" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z"/></svg>
+        <svg class="w-5 h-5 text-fg-yellow" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z"/></svg>
+        <svg class="w-5 h-5 text-fg-yellow" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z"/></svg>
+        <svg class="w-5 h-5 text-fg-yellow" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z"/></svg>
+        <svg class="w-5 h-5 text-fg-disabled" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z"/></svg>
+    </div>
+    <p class="mb-2 text-body text-justify ms-2 me-2">The YogaMate Institute teacher training was one of the best things that happened to me. I have learnt and attended yoga classes under various teachers and practiced yoga in various styles for over 10 years… I am so glad to have found the YogaMate Institute and a teacher like Ganga who is an exceptional teacher with vast knowledge of both theory and practical aspects of yoga in its original and best form. She has changed my life in terms of my own understanding of spirituality.</p>
+    <a href="#" class="block mb-5 text-sm font-medium text-fg-brand hover:underline mx-2">Read more</a>
+    <aside>
+        <p class="mt-1 text-xs text-body mx-2">92545 people found this helpful</p>
+        <div class="flex items-center mt-3">
+            <button type="button" class="mb-2 mx-2 text-body bg-neutral-primary-soft border border-default hover:bg-neutral-secondary-medium hover:text-heading focus:ring-4 focus:ring-neutral-tertiary-soft shadow-xs font-medium leading-5 rounded-base text-xs px-3 py-1.5 focus:outline-none">Helpful</button>
+            <a href="#" class="ps-4 text-sm font-medium text-fg-brand hover:underline border-default ms-4 border-s md:mb-0">Report abuse</a>
+        </div>
+    </aside>
+</article>
+        </div>
+        <div class="col border border-2 rounded-t-lg rounded-b-lg w-370 justify-evenly">
+            <article>
+            <div class="flex items-center mb-4">
+        <img class="mx-2 mt-1 w-15 h-15 me-3 rounded-full" src="https://www.bollywoodshaadis.com/img/article-2025514912573546655000.webp" alt="">
+        <div class="font-medium text-heading">
+            <p>Sobhana <time datetime="2014-08-16 19:00" class="block text-sm text-body">Joined on November 2015</time></p>
+        </div>
+    </div>
+    <div class="flex items-center mb-1 space-x-1 rtl:space-x-reverse">
+        <svg class="w-5 h-5 text-fg-yellow" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z"/></svg>
+        <svg class="w-5 h-5 text-fg-yellow" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z"/></svg>
+        <svg class="w-5 h-5 text-fg-yellow" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z"/></svg>
+        <svg class="w-5 h-5 text-fg-yellow" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z"/></svg>
+        <svg class="w-5 h-5 text-fg-disabled" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.849 4.22c-.684-1.626-3.014-1.626-3.698 0L8.397 8.387l-4.552.361c-1.775.14-2.495 2.331-1.142 3.477l3.468 2.937-1.06 4.392c-.413 1.713 1.472 3.067 2.992 2.149L12 19.35l3.897 2.354c1.52.918 3.405-.436 2.992-2.15l-1.06-4.39 3.468-2.938c1.353-1.146.633-3.336-1.142-3.477l-4.552-.36-1.754-4.17Z"/></svg>
+    </div>
+    <p class="mb-2 text-body text-justify ms-2 me-2">The YogaMate Institute teacher training was one of the best things that happened to me. I have learnt and attended yoga classes under various teachers and practiced yoga in various styles for over 10 years… I am so glad to have found the Himalayan Yoga Institute and a teacher like Ganga who is an exceptional teacher with vast knowledge of both theory and practical aspects of yoga in its original and best form. She has changed my life in terms of my own understanding of spirituality.</p>
+    <a href="#" class="block mb-5 text-sm font-medium text-fg-brand hover:underline mx-2">Read more</a>
+    <aside>
+        <p class="mt-1 text-xs text-body mx-2">52545 people found this helpful</p>
+        <div class="flex items-center mt-3">
+            <button type="button" class="mb-2 mx-2 text-body bg-neutral-primary-soft border border-default hover:bg-neutral-secondary-medium hover:text-heading focus:ring-4 focus:ring-neutral-tertiary-soft shadow-xs font-medium leading-5 rounded-base text-xs px-3 py-1.5 focus:outline-none">Helpful</button>
+            <a href="#" class="ps-4 text-sm font-medium text-fg-brand hover:underline border-default ms-4 border-s md:mb-0">Report abuse</a>
+        </div>
+    </aside>
+</article>
+        </div>
+
+        </div>
+</section>
+<!-- Accordion -->
+ <section class="h-screen p-20">
+    <div class="text-2xl p-5"><h2><Strong>Frequently Asked Questions</Strong></h2></div>
+ 
+<div id="accordion-collapse" data-accordion="collapse" class="rounded-base border border-default overflow-hidden shadow-xs">
+  <h2 id="accordion-collapse-heading-1">
+    <button type="button" class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body rounded-t-base border border-t-0 border-x-0 border-b-default hover:text-heading hover:bg-neutral-secondary-medium gap-3" data-accordion-target="#accordion-collapse-body-1" aria-expanded="true" aria-controls="accordion-collapse-body-1">
+      <span>What are the available slots for Yoga Everyday?</span>
+      <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 15 7-7 7 7"/></svg>
+    </button>
+  </h2>
+  <div id="accordion-collapse-body-1" class="hidden border border-s-0 border-e-0 border-t-0 border-b-default" aria-labelledby="accordion-collapse-heading-1">
+    <div class="p-4 md:p-5">
+      <p class="mb-2 text-body">Our online yoga classes are available six times a day to accommodate your schedule. Choose from flexible time slots: 6:30 AM, 7:30 AM, and 8:30 AM, as well as 5:00 PM, 6:00 PM, and 7:00 PM. Join our yoga sessions online at the comfort of your home.
+</p>
+    </div>
+  </div>
+  <h2 id="accordion-collapse-heading-2">
+    <button type="button" class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body border border-x-0 border-b-default border-t-0 hover:text-heading hover:bg-neutral-secondary-medium gap-3" data-accordion-target="#accordion-collapse-body-2" aria-expanded="false" aria-controls="accordion-collapse-body-2">
+      <span>What’s the difference between yoga and meditation?</span>
+      <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 15 7-7 7 7"/></svg>
+    </button>
+  </h2>
+  <div id="accordion-collapse-body-2" class="hidden border border-s-0 border-e-0 border-t-0 border-b-default" aria-labelledby="accordion-collapse-heading-2">
+    <div class="p-4 md:p-5">
+      <p class="mb-2 text-body">Meditation (dhyana) is one aspect of yoga. Yoga encompasses physical, mental, and spiritual practices, while meditation focuses on cultivating mindfulness and inner stillness.</p>
+    </div>
+  </div>
+  <h2 id="accordion-collapse-heading-3">
+    <button type="button" class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body border border-x-0 border-b-default border-t-0 hover:text-heading hover:bg-neutral-secondary-medium gap-3" data-accordion-target="#accordion-collapse-body-3" aria-expanded="false" aria-controls="accordion-collapse-body-3">
+      <span>Can yoga help with stress and anxiety?</span>
+      <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 15 7-7 7 7"/></svg>
+    </button>
+  </h2>
+  <div id="accordion-collapse-body-3" class="hidden border border-s-0 border-e-0 border-t-0 border-b-default" aria-labelledby="accordion-collapse-heading-3">
+    <div class="p-4 md:p-5 border border-t-default border-b-0 border-x-0">
+      <p class="mb-2 text-body">Yes. Breathing exercises and meditation are proven to reduce stress, improve focus, and promote relaxation.</p>
+    </div>
+  </div>
+  <h2 id="accordion-collapse-heading-4">
+    <button type="button" class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body border border-x-0 border-b-default border-t-0 hover:text-heading hover:bg-neutral-secondary-medium gap-3" data-accordion-target="#accordion-collapse-body-4" aria-expanded="false" aria-controls="accordion-collapse-body-4">
+      <span>Do I need to be flexible to start yoga?</span>
+      <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 15 7-7 7 7"/></svg>
+    </button>
+  </h2>
+  <div id="accordion-collapse-body-4" class="hidden border border-s-0 border-e-0 border-t-0 border-b-default" aria-labelledby="accordion-collapse-heading-4">
+    <div class="p-4 md:p-5 border border-t-default border-b-0 border-x-0">
+      <p class="mb-2 text-body">Absolutely not. Flexibility develops over time with consistent practice. Beginners can start at any level.</p>
+    </div>
+  </div>
+  <h2 id="accordion-collapse-heading-5">
+    <button type="button" class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body border border-x-0 border-b-default border-t-0 hover:text-heading hover:bg-neutral-secondary-medium gap-3" data-accordion-target="#accordion-collapse-body-5" aria-expanded="false" aria-controls="accordion-collapse-body-5">
+      <span>What should I wear to a yoga class?</span>
+      <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 15 7-7 7 7"/></svg>
+    </button>
+  </h2>
+  <div id="accordion-collapse-body-5" class="hidden border border-s-0 border-e-0 border-t-0 border-b-default" aria-labelledby="accordion-collapse-heading-5">
+    <div class="p-4 md:p-5 border border-t-default border-b-0 border-x-0">
+      <p class="mb-2 text-body">Comfortable, breathable clothing that allows free movement. Avoid overly loose garments that may interfere with poses.</p>
+    </div>
+  </div>
+  <h2 id="accordion-collapse-heading-6">
+    <button type="button" class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-body border border-x-0 border-b-default border-t-0 hover:text-heading hover:bg-neutral-secondary-medium gap-3" data-accordion-target="#accordion-collapse-body-6" aria-expanded="false" aria-controls="accordion-collapse-body-6">
+      <span>Do I need special equipment?</span>
+      <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 15 7-7 7 7"/></svg>
+    </button>
+  </h2>
+  <div id="accordion-collapse-body-6" class="hidden border border-s-0 border-e-0 border-t-0 border-b-default" aria-labelledby="accordion-collapse-heading-6">
+    <div class="p-4 md:p-5 border border-t-default border-b-0 border-x-0">
+      <p class="mb-2 text-body">A yoga mat is recommended. Blocks, straps, or bolsters can be helpful but are optional.</p>
+    </div>
+  </div>
+</div>
+</section>
+<!-- Footer -->
+
+
+
+
+<footer class="bg-neutral-secondry bg-green-200">
+    <div>
+    <h1 class="text-center">Get practice tips,class recomendations and exclusive offers stright to your inbox- Sign up to the Newsletter</h1>
+</div>
+<div id="newsletter-banner" tabindex="-1" class="flex justify-between w-full p-4  bg-neutral-primary-soft">
+    <div class="flex items-center shrink-0 w-full mx-auto sm:w-auto">
+        <form class="flex flex-col items-center w-full md:flex-row md:space-x-4 space-y-4 md:space-y-0">
+            <label for="email" class="shrink-0 mb-4 me-auto text-sm font-medium text-heading md:mb-0 md:me-4 md:m-0">Sign up now</label>
+            <input type="email" id="email" class="block w-full md:w-64 px-3 py-2.5 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand px-3 py-2.5 shadow-xs placeholder:text-body" placeholder="Enter your email" required>
+            <button type="submit" class="w-full md:w-auto bg-white box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Subscribe</button>
+        </form>
+    </div>
+</div>
+    <div class="mx-auto w-full max-w-screen-xl">
+      <div class="grid grid-cols-2 gap-8 px-4 py-6 lg:py-8 md:grid-cols-4">
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Classes</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-3">
+                    <a href="#" class=" hover:underline">Classes with Esther</a>
+                </li>
+                <li class="mb-3">
+                    <a href="#" class="hover:underline">20-30 minutes</a>
+                </li>
+                <li class="mb-3">
+                    <a href="#" class="hover:underline">Morning Yoga</a>
+                </li>
+                <li class="mb-3">
+                    <a href="#" class="hover:underline">Evening Yoga</a>
+                </li>
+                <li class="mb-3">
+                    <a href="#" class="hover:underline">Strength and Fitness</a>
+                </li>
+                <li class="mb-3">
+                    <a href="#" class="hover:underline">Women's Health</a>
+                </li>
+                <li class="mb-3">
+                    <a href="#" class="hover:underline">Meditation </a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Magazine</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-3">
+                    <a href="#" class="hover:underline">New in Yoga Magazine</a>
+                </li>
+                <li class="mb-3">
+                    <a href="#" class="hover:underline">Practice</a>
+                </li>
+                <li class="mb-3">
+                    <a href="#" class="hover:underline">Meditation</a>
+                </li>
+                <li class="mb-3">
+                    <a href="#" class="hover:underline">Philosophy</a>
+                </li>
+                <li class="mb-3">
+                    <a href="#" class="hover:underline">Recipies</a>
+                </li>
+                <li class="mb-3">
+                    <a href="#" class="hover:underline">Yin poses</a>
+                </li>
+                <li class="mb-3">
+                    <a href="#" class="hover:underline">Yoga poses</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">help</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-3">
+                    <a href="#" class="hover:underline">Teachers</a>
+                </li>
+                <li class="mb-3">
+                    <a href="#" class="hover:underline">Programs</a>
+                </li>
+                <li class="mb-3">
+                    <a href="#" class="hover:underline">Prices</a>
+                </li>
+                <li class="mb-3">
+                    <a href="#" class="hover:underline">Academy</a>
+                </li>
+                <li><hr class="dropdown-divider mb-2"></li>
+                <li class="mb-2">
+                    <a href="#" class="hover:underline">FAQ</a>
+                </li>
+                <li class="mb-2">
+                    <a href="#" class="hover:underline">Tips for getting started</a>
+                </li>
+                <li class="mb-2">
+                    <a href="#" class="hover:underline">Redeem Coupan Code</a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Legal</h2>
+            <ul class="text-body font-medium">
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Privacy Policy</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Licensing</a>
+                </li>
+                <li class="mb-4">
+                    <a href="#" class="hover:underline">Terms &amp; Conditions</a>
+                </li>
+            </ul>
+        </div>
+        
+    </div>
+    <div class="px-4 py-6 bg-neutral-secondary-soft md:flex md:items-center md:justify-between">
+        <span class="text-sm text-body sm:text-center">© 2025 <a href="https://flowbite.com/">YogaMate™</a>. All Rights Reserved.
+        </span>
+        <div class="flex mt-4 sm:justify-center md:mt-0 space-x-2 rtl:space-x-reverse">
+          <a href="#" class="text-body hover:text-heading">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M13.135 6H15V3h-1.865a4.147 4.147 0 0 0-4.142 4.142V9H7v3h2v9.938h3V12h2.021l.592-3H12V6.591A.6.6 0 0 1 12.592 6h.543Z" clip-rule="evenodd"/></svg>
+                <span class="sr-only">Facebook page</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M18.942 5.556a16.3 16.3 0 0 0-4.126-1.3 12.04 12.04 0 0 0-.529 1.1 15.175 15.175 0 0 0-4.573 0 11.586 11.586 0 0 0-.535-1.1 16.274 16.274 0 0 0-4.129 1.3 17.392 17.392 0 0 0-2.868 11.662 15.785 15.785 0 0 0 4.963 2.521c.41-.564.773-1.16 1.084-1.785a10.638 10.638 0 0 1-1.706-.83c.143-.106.283-.217.418-.331a11.664 11.664 0 0 0 10.118 0c.137.114.277.225.418.331-.544.328-1.116.606-1.71.832a12.58 12.58 0 0 0 1.084 1.785 16.46 16.46 0 0 0 5.064-2.595 17.286 17.286 0 0 0-2.973-11.59ZM8.678 14.813a1.94 1.94 0 0 1-1.8-2.045 1.93 1.93 0 0 1 1.8-2.047 1.918 1.918 0 0 1 1.8 2.047 1.929 1.929 0 0 1-1.8 2.045Zm6.644 0a1.94 1.94 0 0 1-1.8-2.045 1.93 1.93 0 0 1 1.8-2.047 1.919 1.919 0 0 1 1.8 2.047 1.93 1.93 0 0 1-1.8 2.045Z"/></svg>
+                <span class="sr-only">Discord community</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+            <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.795 10.533 20.68 2h-3.073l-5.255 6.517L7.69 2H1l7.806 10.91L1.47 22h3.074l5.705-7.07L15.31 22H22l-8.205-11.467Zm-2.38 2.95L9.97 11.464 4.36 3.627h2.31l4.528 6.317 1.443 2.02 6.018 8.409h-2.31l-4.934-6.89Z"/></svg>
+            <span class="sr-only">Twitter page</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.006 2a9.847 9.847 0 0 0-6.484 2.44 10.32 10.32 0 0 0-3.393 6.17 10.48 10.48 0 0 0 1.317 6.955 10.045 10.045 0 0 0 5.4 4.418c.504.095.683-.223.683-.494 0-.245-.01-1.052-.014-1.908-2.78.62-3.366-1.21-3.366-1.21a2.711 2.711 0 0 0-1.11-1.5c-.907-.637.07-.621.07-.621.317.044.62.163.885.346.266.183.487.426.647.71.135.253.318.476.538.655a2.079 2.079 0 0 0 2.37.196c.045-.52.27-1.006.635-1.37-2.219-.259-4.554-1.138-4.554-5.07a4.022 4.022 0 0 1 1.031-2.75 3.77 3.77 0 0 1 .096-2.713s.839-.275 2.749 1.05a9.26 9.26 0 0 1 5.004 0c1.906-1.325 2.74-1.05 2.74-1.05.37.858.406 1.828.101 2.713a4.017 4.017 0 0 1 1.029 2.75c0 3.939-2.339 4.805-4.564 5.058a2.471 2.471 0 0 1 .679 1.897c0 1.372-.012 2.477-.012 2.814 0 .272.18.592.687.492a10.05 10.05 0 0 0 5.388-4.421 10.473 10.473 0 0 0 1.313-6.948 10.32 10.32 0 0 0-3.39-6.165A9.847 9.847 0 0 0 12.007 2Z" clip-rule="evenodd"/></svg>
+                <span class="sr-only">GitHub account</span>
+            </a>
+            <a href="#" class="text-body hover:text-heading ms-5">
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a10 10 0 1 0 10 10A10.009 10.009 0 0 0 12 2Zm6.613 4.614a8.523 8.523 0 0 1 1.93 5.32 20.093 20.093 0 0 0-5.949-.274c-.059-.149-.122-.292-.184-.441a23.879 23.879 0 0 0-.566-1.239 11.41 11.41 0 0 0 4.769-3.366ZM10 3.707a8.82 8.82 0 0 1 2-.238 8.5 8.5 0 0 1 5.664 2.152 9.608 9.608 0 0 1-4.476 3.087A45.755 45.755 0 0 0 10 3.707Zm-6.358 6.555a8.57 8.57 0 0 1 4.73-5.981 53.99 53.99 0 0 1 3.168 4.941 32.078 32.078 0 0 1-7.9 1.04h.002Zm2.01 7.46a8.51 8.51 0 0 1-2.2-5.707v-.262a31.641 31.641 0 0 0 8.777-1.219c.243.477.477.964.692 1.449-.114.032-.227.067-.336.1a13.569 13.569 0 0 0-6.942 5.636l.009.003ZM12 20.556a8.508 8.508 0 0 1-5.243-1.8 11.717 11.717 0 0 1 6.7-5.332.509.509 0 0 1 .055-.02 35.65 35.65 0 0 1 1.819 6.476 8.476 8.476 0 0 1-3.331.676Zm4.772-1.462A37.232 37.232 0 0 0 15.113 13a12.513 12.513 0 0 1 5.321.364 8.56 8.56 0 0 1-3.66 5.73h-.002Z" clip-rule="evenodd"/></svg>
+                <span class="sr-only">Dribbble account</span>
+            </a>
+        </div>
+      </div>
+    </div>
+</footer>
+
+
+</body>
+</html>
